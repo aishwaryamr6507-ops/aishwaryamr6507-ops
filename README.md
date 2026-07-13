@@ -1,16 +1,18 @@
-## Hi there 👋
+Aishwarya M R
 
-<!--
-**aishwaryamr6507-ops/aishwaryamr6507-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year student focused on data analysis and business intelligence.
 
-Here are some ideas to get you started:
+I work with Power BI and Python to turn raw datasets into dashboards and statistical analysis. Recent work includes a retail sales dashboard and a comparative study of body composition indices using NHANES data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+
+Online Retail Sales Dashboard
+Power BI dashboard covering revenue, customer, and geographic performance for an e-commerce dataset, with data quality tracking built in.
+https://github.com/aishwaryamr6507-ops/Online-retail-dashboard
+
+NHANES Body Composition Analysis
+Statistical comparison of BMI, waist-to-height ratio, and waist-to-hip ratio across ~8,300 participants, using NumPy for standardization and correlation analysis.
+https://github.com/aishwaryamr6507-ops/A-Statistical-Comparison-of-Body-Composition-Indices-Using-NHANES-Body-Measurement-Data
+
+Contact
+LinkedIn: https://www.linkedin.com/in/aishwarya-m-r-71b5a6352
